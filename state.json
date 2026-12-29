@@ -1,7 +1,7 @@
 {
-  "state": "high",
-  "price": 3.3,
-  "period": "night",
-  "threshold": 3,
-  "changedAt": "2026-12-29T04:19:48.817Z"
+  "state": "low",
+  "price": 4.1,
+  "period": "day",
+  "threshold": 5,
+  "changedAt": "2026-12-29T12:51:46.177Z"
 }
